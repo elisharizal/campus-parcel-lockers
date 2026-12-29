@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: campus-parcel-lockers
-    runtime: python
-    plan: free
-    buildCommand: "echo No dependencies to install"
-    startCommand: "python smart_locker_web.py"
-    healthCheckPath: /
